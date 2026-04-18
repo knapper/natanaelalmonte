@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio and resume of Natanael — IT Professional." />
+  <meta property="og:title" content="Natanael | IT Portfolio" />
+  <meta property="og:description" content="Personal portfolio and resume of Natanael — IT Professional." />
+  <meta property="og:type" content="website" />
+  <title>Natanael | IT Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="nav-header" id="nav-header">
+    <nav class="nav-container">
+      <a href="#hero" class="nav-logo">N<span class="accent">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <canvas id="starfield"></canvas>
+    <div class="hero-content">
+      <p class="hero-intro reveal">👋 Hello, I'm</p>
+      <h1 class="hero-name reveal">Natanael<span class="accent">.</span></h1>
+      <div class="hero-typewriter reveal">
+        <span id="typewriter-text"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-description reveal">
+        I am a passionate IT Professional with experience in building and maintaining IT infrastructure and intuitive
+        digital experiences.<br />
+        From cloud computing to network security, I am always looking for new challenges and opportunities to grow.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-scroll reveal">
+        <span>Scroll down</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About <span class="accent">Me</span></h2>
+      <div class="about-grid">
+        <div class="about-image-wrap reveal">
+          <div class="about-image-glow"></div>
+          <img src="images/profilepic1.png" alt="Natanael" class="about-image" id="profile-img"
+            onerror="this.style.display='none'; document.getElementById('profile-placeholder').style.display='flex'" />
+          <div class="about-image-placeholder" id="profile-placeholder">
+            <span>N</span>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <h3>Who am I?</h3>
+          <p>
+            Technical lead with 10+ years of comprehensive experience in network architecture, server administration,
+            and cybersecurity management. Deep expertise in Active Directory, firewall configuration, and cross-platform
+            support across Windows, Linux, and mobile OS environments.
+          </p>
+          <p>
+            I am located in <strong>Saskatoon, Saskatchewan</strong> and I have a Post-Graduate degree in Technology
+            Management and finishing a second Post-Grad Certification in Cloud Computing and Blockchain.
+            Passionate about continuous innovation and solving complex technical challenges through automated and
+            centralized management.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number" data-target="10">0</span><span class="accent">+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="3">0</span><span class="accent">+</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <!--
+            <div class="stat">
+              <span class="stat-number" data-target="10">0</span><span class="accent">+</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+            -->
+          </div>
+          <a href="#contact" class="btn btn-primary" style="margin-top:1.5rem">Let's Talk</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="accent">Skills</span></h2>
+      <p class="section-subtitle reveal">Technologies and tools I work with</p>
+      <div class="skills-grid">
+        <!-- Cards are rendered by JS -->
+      </div>
+      <div class="skills-bars reveal" style="margin-top:3rem">
+        <h3 class="skills-bars-title">Proficiency</h3>
+        <div id="skill-bars"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE ========== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section-title reveal">Work <span class="accent">Experience</span></h2>
+      <div class="timeline" id="timeline">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION ========== -->
+  <section class="section" id="education">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="accent">Education</span></h2>
+      <p class="section-subtitle reveal">Academic background and certifications</p>
+      <div class="timeline" id="education-timeline">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="accent">Projects</span></h2>
+      <p class="section-subtitle reveal">A selection of things I've built</p>
+      <div class="filter-bar reveal" id="filter-bar">
+        <!-- Rendered by JS -->
+      </div>
+      <div class="projects-grid" id="projects-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Get In <span class="accent">Touch</span></h2>
+      <p class="section-subtitle reveal">Have a project in mind? Let's talk.</p>
+      <div class="contact-list reveal">
+        <a href="mailto:natanael.al@gmail.com" class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div>
+            <strong>Email</strong>
+            <span>natanael.al@gmail.com</span>
+          </div>
+        </a>
+        <a href="https://linkedin.com/in/natanaelalmontebaez" target="_blank" rel="noopener" class="contact-item">
+          <div class="contact-icon">💼</div>
+          <div>
+            <strong>LinkedIn</strong>
+            <span>natanaelalmontebaez</span>
+          </div>
+        </a>
+        <a href="https://github.com/knapper" target="_blank" rel="noopener" class="contact-item">
+          <div class="contact-icon">🐙</div>
+          <div>
+            <strong>GitHub</strong>
+            <span>knapper</span>
+          </div>
+        </a>
+      </div>
+      <div class="contact-location reveal">
+        📍 <span><strong>Location:</strong> Saskatoon, Saskatchewan</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; Built by <span class="accent">Natanael</span> · <span id="footer-year"></span></p>
+      <p style="font-size:0.8rem; margin-top:0.25rem; opacity:0.4;">Made with HTML, CSS &amp; JS</p>
+    </div>
+  </footer>
+
+  <!-- ========== PROJECT MODAL ========== -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+
+</html>
